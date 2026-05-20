@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Project artifacts
+models/*.joblib
+models/*.pkl
+reports/figures/*.png
+reports/metrics.json
+data/raw/
+data/processed/
+
+# Keep folder structure
+!models/.gitkeep
+!reports/figures/.gitkeep
+!data/.gitkeep
